@@ -1,0 +1,15 @@
+com\sriram\ecommerce\authservice\AuthServiceApplication.class
+com\sriram\ecommerce\authservice\resource\UserResource.class
+com\sriram\ecommerce\authservice\resource\welcomeresource.class
+com\sriram\ecommerce\authservice\repository\UserStatusRepository.class
+com\sriram\ecommerce\authservice\jwt\JwtUtils.class
+com\sriram\ecommerce\authservice\model\Roles.class
+com\sriram\ecommerce\authservice\config\UserClient.class
+com\sriram\ecommerce\authservice\service\UserService.class
+com\sriram\ecommerce\authservice\model\UserStatus.class
+com\sriram\ecommerce\authservice\model\Users.class
+com\sriram\ecommerce\authservice\repository\RolesRepository.class
+com\sriram\ecommerce\authservice\domain\UserDomain.class
+com\sriram\ecommerce\authservice\domain\UserRegistrationRequest.class
+com\sriram\ecommerce\authservice\jwt\JwtAuthenticationFilter.class
+com\sriram\ecommerce\authservice\repository\UsersRepository.class

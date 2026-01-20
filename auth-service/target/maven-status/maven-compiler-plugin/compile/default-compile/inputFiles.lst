@@ -1,0 +1,15 @@
+C:\Ramesh\microservices-ecommerce\auth-service\src\main\java\com\sriram\ecommerce\authservice\AuthServiceApplication.java
+C:\Ramesh\microservices-ecommerce\auth-service\src\main\java\com\sriram\ecommerce\authservice\config\UserClient.java
+C:\Ramesh\microservices-ecommerce\auth-service\src\main\java\com\sriram\ecommerce\authservice\domain\UserDomain.java
+C:\Ramesh\microservices-ecommerce\auth-service\src\main\java\com\sriram\ecommerce\authservice\domain\UserRegistrationRequest.java
+C:\Ramesh\microservices-ecommerce\auth-service\src\main\java\com\sriram\ecommerce\authservice\jwt\JwtAuthenticationFilter.java
+C:\Ramesh\microservices-ecommerce\auth-service\src\main\java\com\sriram\ecommerce\authservice\jwt\JwtUtils.java
+C:\Ramesh\microservices-ecommerce\auth-service\src\main\java\com\sriram\ecommerce\authservice\model\Roles.java
+C:\Ramesh\microservices-ecommerce\auth-service\src\main\java\com\sriram\ecommerce\authservice\model\Users.java
+C:\Ramesh\microservices-ecommerce\auth-service\src\main\java\com\sriram\ecommerce\authservice\model\UserStatus.java
+C:\Ramesh\microservices-ecommerce\auth-service\src\main\java\com\sriram\ecommerce\authservice\repository\RolesRepository.java
+C:\Ramesh\microservices-ecommerce\auth-service\src\main\java\com\sriram\ecommerce\authservice\repository\UsersRepository.java
+C:\Ramesh\microservices-ecommerce\auth-service\src\main\java\com\sriram\ecommerce\authservice\repository\UserStatusRepository.java
+C:\Ramesh\microservices-ecommerce\auth-service\src\main\java\com\sriram\ecommerce\authservice\resource\UserResource.java
+C:\Ramesh\microservices-ecommerce\auth-service\src\main\java\com\sriram\ecommerce\authservice\resource\welcomeresource.java
+C:\Ramesh\microservices-ecommerce\auth-service\src\main\java\com\sriram\ecommerce\authservice\service\UserService.java
